@@ -151,6 +151,18 @@
 <table class="table table-sm table-borderless">
 
 <tr>
+<th scope="row">Dec 17, 2026</th>
+<td>
+Three papers forthcoming at <a href="https://iclr.cc/Conferences/2027" rel="external nofollow noopener" target="_blank">ICLR 2027</a>,
+<ul>
+  <li>the first, <a href="https://arxiv.org/pdf/2610.42081" rel="external nofollow noopener" target="_blank">Differentially Private Synthetic Data from Sliced Chebyshev Moments</a>, is our DP synthetic data algorithm that matches noisy Chebyshev moments along random 1-D projections. I’m planning to write a blog post about this one soon. Joint work with <a href="https://www.rtealwitter.com/" rel="external nofollow noopener" target="_blank">R. Teal Witter</a> and <a href="https://www.chrismusco.com/" rel="external nofollow noopener" target="_blank">Christopher Musco</a>.</li>
+  <li>the second, <a href="">A Natively Differentially Private Foundation Model from Noisy Chebyshev Moments</a>, introduces a new framework for tabular foundation models that are somehow “inherently” DP (as in, pretrained to read a one-time DP moment release instead of raw data ICL). Also with <a href="https://peihanliu.com/" rel="external nofollow noopener" target="_blank">Peihan Liu</a>.</li>
+  <li>and the third, <a href="https://arxiv.org/abs/2606.01849" rel="external nofollow noopener" target="_blank">ContinuousBench: Can differentially private synthetic data transfer knowledge?</a> (<a href="https://peihanliu.com/posts/continuousbench.html" rel="external nofollow noopener" target="_blank">blog post</a>), is a new approach to benchmarking DP synthetic text data (and shows that state-of-the-art DP text synthesis largely fails to transfer new knowledge from a private corpus!). Big shoutout to <a href="https://peihanliu.com/" rel="external nofollow noopener" target="_blank">Peihan Liu</a>, who co-led this work with <a href="https://alexbie98.github.io/" rel="external nofollow noopener" target="_blank">Alex Bie</a>. Joint work with a big team across a few different orgs, <a href="https://wwkong.github.io/" rel="external nofollow noopener" target="_blank">Weiwei Kong</a>, <a href="https://scholar.google.com/citations?user=eIdQR5oAAAAJ&amp;hl=en" rel="external nofollow noopener" target="_blank">Natalia Ponomareva</a>, <a href="http://www.gautamkamath.com/" rel="external nofollow noopener" target="_blank">Gautam Kamath</a>, <a href="https://rachelcummings.com/" rel="external nofollow noopener" target="_blank">Rachel Cummings</a>, <a href="https://roxanageambasu.github.io/" rel="external nofollow noopener" target="_blank">Roxana Geambasu</a>, <a href="https://ygan397.github.io/" rel="external nofollow noopener" target="_blank">Yu Gan</a>, and <a href="https://tslilyai.github.io/" rel="external nofollow noopener" target="_blank">Lillian Tsai</a>.</li>
+</ul>
+
+</td>
+</tr>
+<tr>
 <th scope="row">Nov 2, 2026</th>
 <td>
 New pre-print that I’m quite excited about: <a href="https://arxiv.org/pdf/2610.42081" rel="external nofollow noopener" target="_blank">Differentially Private Synthetic Data from Sliced Chebyshev Moments</a> with <a href="https://www.rtealwitter.com/" rel="external nofollow noopener" target="_blank">Teal Witter</a> and <a href="https://www.chrismusco.com/" rel="external nofollow noopener" target="_blank">Chris Musco</a>. Many practical DP synthetic data methods only preserve low-dimensional marginals, and so can only capture global structure by (essentially) luck. Our algorithm, SPLICE, gets around this by matching noisy <em>sliced</em> Chebyshev moments. We actually prove a Sliced Wasserstein-1 guarantee that is <strong>independent of the data dimension</strong>, and  we show that SPLICE is state-of-the-art on some measures in an extensive benchmark. This paper ties together a few different threads from the past few years, please reach out with questions / comments!
@@ -174,13 +186,6 @@ Two papers accepted at <a href="https://icml.cc/Conferences/2026" rel="external 
   <li>
 <a href="https://arxiv.org/pdf/2602.07203" rel="external nofollow noopener" target="_blank">Exactly Computing do-Shapley Values</a> with <a href="https://www.rtealwitter.com/" rel="external nofollow noopener" target="_blank">R. Teal Witter</a> (who led this one expertly!), Alvaro Parafita, Tomas Garriga, Maximilian Muschalik, Fabian Fumagalli, and Axel Brando.</li>
 </ul>
-
-</td>
-</tr>
-<tr>
-<th scope="row">May 2, 2026</th>
-<td>
-I defended my PhD! Huge thanks to my committee: Julia Stoyanovich, Christopher Musco, Rachel Cummings, Bill Howe. And to everyone who came out to support :)
 
 </td>
 </tr>
@@ -409,7 +414,7 @@ I defended my PhD! Huge thanks to my committee: Julia Stoyanovich, Christopher M
 
     <!-- Footer -->    <footer class="sticky-bottom mt-5">
       <div class="container">
-        © Copyright 2026 Lucas  Rosenblatt.<br>Last updated: November 02, 2026.
+        © Copyright 2026 Lucas  Rosenblatt.<br>Last updated: December 17, 2026.
       </div>
     </footer>
 
